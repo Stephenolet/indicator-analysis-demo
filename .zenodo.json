@@ -1,0 +1,9 @@
+{
+  "upload_type": "software",
+  "title": "ELIPAR Indicator Analysis Methods, Synthetic Demo",
+  "creators": [{"name": "Olet, Stephen Charles", "affiliation": "International Rescue Committee, Uganda"}],
+  "description": "Synthetic R example of aggregate indicator checks and publication-table workflows. Uses fictional site labels and invented values. Contains no household records, real indicator codes, district data, or project results.",
+  "version": "0.1.0",
+  "license": "MIT",
+  "keywords": ["indicator analysis", "R", "humanitarian monitoring", "synthetic data", "reproducible analysis"]
+}
