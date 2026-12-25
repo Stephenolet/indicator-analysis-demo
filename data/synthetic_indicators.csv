@@ -1,0 +1,9 @@
+week,site,service_area,measure,weekly_value,cumulative_value,target_value,submitted
+Week 1,Site A,Community support,Outreach sessions,8,8,32,TRUE
+Week 1,Site B,Community support,Outreach sessions,6,6,30,TRUE
+Week 1,Site C,Child protection,Follow-up actions,4,4,20,TRUE
+Week 1,Site D,Shelter and NFI,Support actions,7,7,28,FALSE
+Week 2,Site A,Community support,Outreach sessions,9,17,32,TRUE
+Week 2,Site B,Community support,Outreach sessions,5,11,30,TRUE
+Week 2,Site C,Child protection,Follow-up actions,6,10,20,TRUE
+Week 2,Site D,Shelter and NFI,Support actions,8,15,28,TRUE
