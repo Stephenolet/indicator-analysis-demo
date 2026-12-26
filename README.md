@@ -1,6 +1,6 @@
-# ELIPAR Indicator Analysis Methods, Synthetic Demo
+# Indicator Analysis Methods, Synthetic Demo
 
-This repository is a synthetic example of the R-based indicator analysis and publication-table workflows represented in the IRC folder. It is a new demonstration package, not a copy of project datasets or report outputs.
+This repository is a synthetic example of the R-based indicator analysis and publication-table workflows used in humanitarian programme monitoring. It is a new demonstration package, not a copy of project datasets or report outputs.
 
 It uses base R and a small fictional aggregate dataset. The script checks required columns, calculates progress against targets, summarizes reports by fictional site and service area, and writes an aggregate CSV. It contains no household records, real indicator codes, district data, or project results.
 

@@ -1,11 +1,11 @@
 cff-version: 1.2.0
 message: "If you use this work, please cite it using the metadata below."
-title: "ELIPAR Indicator Analysis Methods, Synthetic Demo"
+title: "Indicator Analysis Methods, Synthetic Demo"
 type: software
-version: 0.1.0
+version: 0.1.1
 doi: 10.5281/zenodo.25623544
 repository-code: "https://github.com/Stephenolet/indicator-analysis-demo"
-date-released: 2026-12-25
+date-released: 2026-12-26
 license: MIT
 authors:
   - family-names: Olet
